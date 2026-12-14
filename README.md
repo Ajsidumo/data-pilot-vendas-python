@@ -2,7 +2,7 @@
 
 Um painel para acompanhar as vendas e fazer perguntas aos dados sem procurar valores numa folha de cálculo. A aplicação calcula as métricas em Python e usa o OpenRouter para escolher as funções. O Python apresenta os resultados calculados.
 
-Projeto preparado para o desafio **Data Pilot — Análise Inteligente de Dados com Agentes de IA**, do Santander Dados com Python e IA, na DIO. Esta é uma implementação independente do enunciado; não reproduz o repositório do formador, que não foi fornecido.
+Projeto preparado para o desafio **Data Pilot — Análise Inteligente de Dados com Agentes de IA**, do Santander Dados com Python e IA, na DIO. 
 
 ## O que pode consultar
 
@@ -34,7 +34,7 @@ A receita mensal permite acompanhar a evolução das vendas. O segundo gráfico 
 
 ![Evolução da receita mensal entre janeiro e novembro de 2026](02-receita-mensal.png)
 
-![As cinco cidades com maior receita: Lisboa, Porto, Faro, Coimbra e Maputo](cidades.png)
+![As cinco cidades com maior receita: Lisboa, Porto, Faro, Coimbra e Maputo](03-cidades.png)
 
 ### Conversar com os dados
 
@@ -173,4 +173,4 @@ Os testes usam um conjunto pequeno com resultados conhecidos para verificar as c
 - [Modelo openrouter/free](https://openrouter.ai/docs/guides/routing/routers/free-router)
 - [Conversas no Streamlit](https://docs.streamlit.io/develop/api-reference/chat)
 
-Preparado para o portefólio de Aurélio João Sidumo.
+
