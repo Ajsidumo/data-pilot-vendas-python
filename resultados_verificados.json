@@ -1,0 +1,25 @@
+{
+  "origem": "Dados fictícios gerados com semente 2026",
+  "preparacao": {
+    "linhas_recebidas": 482,
+    "duplicados_removidos": 2,
+    "pedidos_validos": 480
+  },
+  "metricas_sem_filtros": {
+    "receita_total": 140126.18,
+    "pedidos": 403,
+    "valor_medio_pedido": 347.71,
+    "clientes_unicos": 131,
+    "taxa_cancelamento": 10.21,
+    "receita_media_cliente": 1069.67
+  },
+  "python": "3.12.16",
+  "versoes_verificadas": {
+    "pandas": "2.2.3",
+    "streamlit": "1.68.0",
+    "plotly": "7.2.0",
+    "requests": "2.34.2",
+    "python-dotenv": "1.2.2",
+    "pytest": "9.2.0"
+  }
+}
