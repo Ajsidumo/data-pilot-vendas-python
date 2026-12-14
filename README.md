@@ -26,15 +26,15 @@ Capturas reais da execução local com os dados fictícios do projecto.
 
 Os seis indicadores resumem as vendas no período seleccionado.
 
-![Indicadores de vendas: receita, pedidos, valor médio, clientes, cancelamento e receita por cliente](docs/imagens/01-painel.png)
+![Indicadores de vendas: receita, pedidos, valor médio, clientes, cancelamento e receita por cliente](01-painel.png)
 
 *O indicador de 10,21% corresponde à taxa de cancelamento.*
 
 A receita mensal permite acompanhar a evolução das vendas. O segundo gráfico compara as cinco cidades com maior receita.
 
-![Evolução da receita mensal entre janeiro e novembro de 2026](docs/imagens/02-receita-mensal.png)
+![Evolução da receita mensal entre janeiro e novembro de 2026](02-receita-mensal.png)
 
-![As cinco cidades com maior receita: Lisboa, Porto, Faro, Coimbra e Maputo](docs/imagens/03-cidades.png)
+![As cinco cidades com maior receita: Lisboa, Porto, Faro, Coimbra e Maputo](cidades.png)
 
 ### Conversar com os dados
 
@@ -42,11 +42,11 @@ Cada recorte mostra uma pergunta, a resposta e a ferramenta executada em Python.
 
 | Receita total | Pedidos concluídos |
 |:---:|:---:|
-| ![Consulta da receita total: 140 126,18 euros](docs/imagens/04-consulta-receita.png) | ![Consulta dos pedidos concluídos: 403](docs/imagens/05-consulta-pedidos.png) |
+| ![Consulta da receita total: 140 126,18 euros](04-consulta-receita.png) | ![Consulta dos pedidos concluídos: 403](05-consulta-pedidos.png) |
 | **Valor médio por pedido** | **Clientes com compras concluídas** |
-| ![Consulta do valor médio por pedido: 347,71 euros](docs/imagens/06-consulta-valor-medio.png) | ![Consulta dos clientes distintos: 131](docs/imagens/07-consulta-clientes.png) |
+| ![Consulta do valor médio por pedido: 347,71 euros](06-consulta-valor-medio.png) | ![Consulta dos clientes distintos: 131](07-consulta-clientes.png) |
 | **Taxa de cancelamento** | **Receita média por cliente** |
-| ![Consulta da taxa de cancelamento: 10,21 por cento](docs/imagens/08-consulta-cancelamento.png) | ![Consulta da receita média por cliente: 1 069,67 euros](docs/imagens/09-consulta-receita-cliente.png) |
+| ![Consulta da taxa de cancelamento: 10,21 por cento](08-consulta-cancelamento.png) | ![Consulta da receita média por cliente: 1 069,67 euros](09-consulta-receita-cliente.png) |
 
 A receita média por cliente é a melhoria principal deste projecto. Divide a receita dos pedidos concluídos pelo número de clientes distintos com compras concluídas.
 
